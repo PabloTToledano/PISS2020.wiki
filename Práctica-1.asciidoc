@@ -9,7 +9,7 @@ Tambien se puede entender como el tiempo que tarda un mensaje en hacer el viaje 
 ### Jitter:
 El jitter es el intervalo de dos tiempos de máxima eficiencia de una señal que varía con el tiempo.
 
-###Perdida de Datagrama:
+### Perdida de Datagrama:
 La perdida de datagramas es perdida de información durante una transferencia UDP, ya sea por una red saturada o bien una cabecera errónea.
 
 ### Throughput:
