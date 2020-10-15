@@ -40,7 +40,11 @@ Efecto en la conexión:
 El ancho de banda nos dice cuantos datos teóricos pueden viajar por un canal , esos datos pueden ser desde una descarga de un archivo a un video en streaming, cuando mayor sea este ancho de banda más rápido podremos enviar esos datos.
 
 # APARTADO 1.b: Herramienta iperf
+
 • Estudio de la herramienta iperf; propósito, uso y utilidad. 
+
+Iperf se utiliza para hacer distintas pruebas en redes, se crean flujos TCP y UDP de los cuales, al finalizar la prueba se pueden analizar varios parámetros.
+
 • Documentar opciones utilizadas durante la práctica. • Realizar diversas mediciones (variando el protocolo de transporte, el tamaño de ventana y el número de conexiones en paralelo) sobre el ancho de banda disponible entre: 
   ▪ Dos máquinas distintas. 
   ▪ Dos interfaces virtuales dentro de una misma máquina (ver anexo 1). 
