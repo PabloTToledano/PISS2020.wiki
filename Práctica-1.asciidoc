@@ -13,11 +13,18 @@ Un ejemplo de como afecta la latencia en la conexión la tenemos en las videolla
 El jitter es el intervalo de dos tiempos de máxima eficiencia de una señal que varía con el tiempo.
 
 Efecto en la conexión: 
+El jitter se nota especialmente en VoIP, la voz se solapa, se para y continua sin sonar las frases enteras.
+En las conferencias, el video pega saltos en los que el audio no se sincroniza, se corta el audio y demás como en VoIP.
+Esto se puede solucionar añadiendo un buffer para controlar el jitter.
+
 
 ### Perdida de Datagrama:
 La perdida de datagramas es perdida de información durante una transferencia UDP, ya sea por una red saturada o bien una cabecera errónea.
 
 Efecto en la conexión: 
+La pérdida de datagramas tiene efectos distintos dependiendo del tipo de archivo/dato a enviar/recibir, si es video, se verán bloques de pixeles corrutos, audio que se rompe, etc…
+En un ejecutable puede llegar a haber daños en el software que hagan imposible su ejecución.
+
 
 ### Throughput:
 La cantidad de datos real que pueden ser transferidos en un periodo de tiempo.
