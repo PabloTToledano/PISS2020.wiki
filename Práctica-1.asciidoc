@@ -7,6 +7,7 @@ La latencia es el tiempo que tarda una petición desde el emisor al receptor jun
 Tambien se puede entender como el tiempo que tarda un mensaje en hacer el viaje de ida y vuelta.
 
 Efecto en la conexión: 
+Un ejemplo de como afecta la latencia en la conexión la tenemos en las videollamadas, si la latencia es alta observaremos como la comunición se produce de manera desfasada o con retraso. Lo ideal sería tener una latencia lo más baja posible que permita tener una conexión lo más parecida a tiempo real.
 
 ### Jitter:
 El jitter es el intervalo de dos tiempos de máxima eficiencia de una señal que varía con el tiempo.
@@ -22,6 +23,7 @@ Efecto en la conexión:
 La cantidad de datos real que pueden ser transferidos en un periodo de tiempo.
 
 Efecto en la conexión: 
+Pongamos el caso de un switch que tiene 5 puertos Fast Ethernet, estos tienen un ancho de banda de 100mb y saturamos los 5 puertos. Podríamos llegar a observar que en uno de esos puertos solo podremos obtener la mitad de ese ancho de banda, ya que el throughput del switch es menor que la suma teorica del ancho de banda de los 5 puertos.
 
 ### Ancho de banda:
 Cantidad de datos teórica que puede viajar en un canal, este puede ser Wi-Fi, ethernet , redes moviles, etc.
