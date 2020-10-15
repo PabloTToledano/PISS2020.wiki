@@ -27,7 +27,7 @@ En un ejecutable puede llegar a haber daños en el software que hagan imposible 
 
 
 ### Throughput:
-La cantidad de datos real que pueden ser transferidos en un periodo de tiempo.
+La cantidad de datos real que pueden ser transferidos en un periodo de tiempo. La cantidad de esos datos puede verse afectada por el protocolo de comunicación o la latencia.
 
 Efecto en la conexión: 
 Pongamos el caso de un switch que tiene 5 puertos Fast Ethernet, estos tienen un ancho de banda de 100mb y saturamos los 5 puertos. Podríamos llegar a observar que en uno de esos puertos solo podremos obtener la mitad de ese ancho de banda, ya que el throughput del switch es menor que la suma teorica del ancho de banda de los 5 puertos.
