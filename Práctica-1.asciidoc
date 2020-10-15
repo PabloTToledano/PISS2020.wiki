@@ -48,10 +48,11 @@ Iperf se utiliza para hacer distintas pruebas en redes, se crean flujos TCP y UD
 • Documentar opciones utilizadas durante la práctica.
 • Realizar diversas mediciones (variando el protocolo de transporte, el tamaño de ventana y el número de conexiones en paralelo) sobre el ancho de banda disponible entre:
   ▪ Dos máquinas distintas por cable. 
-   ▪ Dos máquinas distintas por wifi. 
+  ▪ Dos máquinas distintas por wifi. 
   ▪ Dos interfaces virtuales dentro de una misma máquina (ver anexo 1). 
   ▪ Loopback local. 
   ▪ Dos máquinas distintas conectadas a través  internet. 
+
 • Identificar el cuello de botella de la conexión. 
 • Documentar las conclusiones sobre los resultados obtenidos.
 
