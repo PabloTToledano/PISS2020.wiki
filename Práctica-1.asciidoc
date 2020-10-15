@@ -26,9 +26,11 @@ Efecto en la conexión:
 Pongamos el caso de un switch que tiene 5 puertos Fast Ethernet, estos tienen un ancho de banda de 100mb y saturamos los 5 puertos. Podríamos llegar a observar que en uno de esos puertos solo podremos obtener la mitad de ese ancho de banda, ya que el throughput del switch es menor que la suma teorica del ancho de banda de los 5 puertos.
 
 ### Ancho de banda:
-Cantidad de datos teórica que puede viajar en un canal, este puede ser Wi-Fi, ethernet , redes moviles, etc.
+Cantidad de datos teórica que puede viajar en un canal, este puede ser Wi-Fi, ethernet , redes móviles, etc.
 
 Efecto en la conexión: 
+
+El ancho de banda nos dice cuantos datos teóricos pueden viajar por un canal , esos datos pueden ser desde una descarga de un archivo a un video en streaming, cuando mayor sea este ancho de banda más rápido podremos enviar esos datos.
 
 # APARTADO 1.b: Herramienta iperf
 • Estudio de la herramienta iperf; propósito, uso y utilidad. 
