@@ -6,6 +6,12 @@ de datagramas y ancho de banda.
 La latencia es el tiempo que tarda una petición desde el emisor al receptor junto con el tiempo que tarda el emisor en procesarla.
 Tambien se puede entender como el tiempo que tarda un mensaje en hacer el viaje de ida y vuelta.
 
+## Jitter:
+El jitter es el intervalo de dos tiempos de máxima eficiencia de una señal que varía con el tiempo.
+
+##Perdida de Datagrama:
+La perdida de datagramas es perdida de información durante una transferencia UDP, ya sea por una red saturada o bien una cabecera errónea.
+
 ### Throughput:
 La cantidad de datos real que pueden ser transferidos en un periodo de tiempo.
 
