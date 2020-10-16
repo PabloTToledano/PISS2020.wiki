@@ -85,6 +85,8 @@ Test TCP:
 Test UDP limite de ancho en infinito:
 ![test UDP](https://i.imgur.com/yK2Rvdp.png)
 
+El cuello de botella en ambas pruebas se encuentra en el enlace 4G. El ancho de banda de la conexion 4G puede llegar a 300mb teoricos, pero debido a la naturaleza de esta conexión, se ve delimitada por aspectos como el número de usuarios conectados a la BTS o el medio (si existen paredes, distancia a la antena,etc)
+
 • Identificar el cuello de botella de la conexión. 
 • Documentar las conclusiones sobre los resultados obtenidos.
 
