@@ -66,7 +66,6 @@ TCP con window establecida a 69
 ![test window 69](https://i.imgur.com/NXn6Nr6.png)
 
   ▪ Dos máquinas distintas por wifi.
-
 Prueba realizada en dos ordenadores conectados al mismo router, uno mediante Ethernet gigabit cat 5e y el otro con Wi-Fi 4 a 2.4 GHz.
 Primer aprueba, TCP:
 ![TCP WiFi](https://i.imgur.com/hg2zhwX.png)
