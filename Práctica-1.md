@@ -99,6 +99,7 @@ El cuello de botella en este caso es la capacidad de procesamiento de la CPU
   ▪ Loopback local. 
 
 ![test loopback](https://i.imgur.com/eO6o6qp.png)
+
 El cuello de botella en este caso serían los recursos del pc , entre ellos la velocidad de la memoria ram y el procesador.
 
   ▪ Dos máquinas distintas conectadas a través  internet. 
