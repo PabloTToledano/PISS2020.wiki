@@ -65,9 +65,12 @@ TCP  configuración por defecto:
 TCP con window establecida a 69
 ![test window 69](https://i.imgur.com/NXn6Nr6.png)
 
-  ▪ Dos máquinas distintas por wifi. 
+  ▪ Dos máquinas distintas por wifi. im
   ▪ Dos interfaces virtuales dentro de una misma máquina (ver anexo 1). 
   ▪ Loopback local. 
+
+![test loopback](https://i.imgur.com/eO6o6qp.png)
+
   ▪ Dos máquinas distintas conectadas a través  internet. 
 El pc de Eduardo se configura en modo servidor y el movil de Pablo en modo cliente. Para la realizacion de esta prueba se ha tenido que abrir el puerto correspondiente de iperf para poder recibir tráfico del cliente (movil de Pablo). 
 
