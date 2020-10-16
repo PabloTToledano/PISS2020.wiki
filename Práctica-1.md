@@ -53,6 +53,7 @@ Iperf se utiliza para hacer distintas pruebas en redes, se crean flujos TCP y UD
 -b ancho de a utlizar en la medición
 -w cambia el tamaño de la ventana
 -P numero de conexiones en paralelo
+-B permite establer la interfaz a usar
 
 • Realizar diversas mediciones (variando el protocolo de transporte, el tamaño de ventana y el número de conexiones en paralelo) sobre el ancho de banda disponible entre:
 So
@@ -64,7 +65,7 @@ TCP  configuración por defecto:
 
 TCP con window establecida a 69
 ![test window 69](https://i.imgur.com/NXn6Nr6.png)
-
+El cuello de botella en el primer caso se encuentra en el switch Fast Ethernet que solo dispone de un ancho de banda de hasta 100Mb/s. En el segundo caso el cuello de botella se encuentra en el diminuto tamaño de la ventana, al ser tan pequeño se descartan la mayoria de paquetes lo que fuerza al protocolo TCP a realizar reenvios provocando un thoughtput bastante inferior al esperado.
   ▪ Dos máquinas distintas por wifi.
 
 Prueba realizada en dos ordenadores conectados al mismo router, uno mediante Ethernet gigabit cat 5e y el otro con Wi-Fi 4 a 2.4 GHz.
@@ -84,9 +85,11 @@ Tercera prueba, UDP sin límite de tamaño y con 3 clientes paralelos:
 Esta prueba ha quedado sin resultados ya que a pesar de cambiar parámetros e investigar no hemos sido capaces de hacerla funcionar. Tras investigar más en profundidad hemos encontrado que iperf3 no es 100% compatible con Windows10 ya que su ultima versión se publico hace 10 años, por ende, no hay forma de hacerlo funcionar.
 
   ▪ Dos interfaces virtuales dentro de una misma máquina (ver anexo 1). 
+
   ▪ Loopback local. 
 
 ![test loopback](https://i.imgur.com/eO6o6qp.png)
+El cuello de botella en este caso serían los recursos del pc , entre ellos la velocidad de la memoria ram y el procesador.
 
   ▪ Dos máquinas distintas conectadas a través  internet. 
 El pc de Eduardo se configura en modo servidor y el movil de Pablo en modo cliente. Para la realizacion de esta prueba se ha tenido que abrir el puerto correspondiente de iperf para poder recibir tráfico del cliente (movil de Pablo). 
