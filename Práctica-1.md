@@ -68,13 +68,17 @@ TCP con window establecida a 69
   ▪ Dos máquinas distintas por wifi.
 
 Prueba realizada en dos ordenadores conectados al mismo router, uno mediante Ethernet gigabit cat 5e y el otro con Wi-Fi 4 a 2.4 GHz.
+
 Primer aprueba, TCP:
+
 ![TCP WiFi](https://i.imgur.com/hg2zhwX.png)
 
 Segunda prueba, UDP sin límite de tamaño y sin clientes paralelos:
+
 ![UDP WiFi](https://i.imgur.com/JVzma2w.png)
 
 Tercera prueba, UDP sin límite de tamaño y con 3 clientes paralelos:
+
 ![UDP WiFi Parallel](https://i.imgur.com/eeuGHvb.png)
 
 Esta prueba ha quedado sin resultados ya que a pesar de cambiar parámetros e investigar no hemos sido capaces de hacerla funcionar. Tras investigar más en profundidad hemos encontrado que iperf3 no es 100% compatible con Windows10 ya que su ultima versión se publico hace 10 años, por ende, no hay forma de hacerlo funcionar.
