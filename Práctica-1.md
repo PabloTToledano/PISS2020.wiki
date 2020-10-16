@@ -86,11 +86,15 @@ Tercera prueba, UDP sin límite de tamaño y con 3 clientes paralelos:
 
 Esta prueba ha quedado sin resultados ya que a pesar de cambiar parámetros e investigar no hemos sido capaces de hacerla funcionar. Tras investigar más en profundidad hemos encontrado que iperf3 no es 100% compatible con Windows10 ya que su ultima versión se publico hace 10 años, por ende, no hay forma de hacerlo funcionar.
 
+El cuello de botella en este caso es la tecnología WiFi 4 con una velocidad máxima teórica de 600mb/s.
+
   ▪ Dos interfaces virtuales dentro de una misma máquina (ver anexo 1).
 
 Tras configurar dos interfaces vituales con los comandos proporcionados en el enunciado de la práctica, hacemos uso de una opción nueva de iperf3 -B para epecificar la ip que usaremos como cliente y como servidor, los resultados son los siguientes:
 
 ![Vith](https://i.imgur.com/y5LgDhk.png)
+
+El cuello de botella en este caso es la capacidad de procesamiento de la CPU
 
   ▪ Loopback local. 
 
