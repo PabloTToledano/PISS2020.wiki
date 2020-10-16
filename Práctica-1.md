@@ -60,10 +60,10 @@ So
   ▪ Dos máquinas distintas por cable.
 Prueba realizada sobre dos pc conectados mediante cable ethernet cat  5e a switch Fast Ethernet 10/100.
 TCP  configuración por defecto:
-![test TCP](https://imgur.com/vXVEKIC) 
+![test TCP](https://i.imgur.com/vXVEKIC.png) 
 
 TCP con window establecida a 69
-![test window 69](https://imgur.com/NXn6Nr6)
+![test window 69](https://i.imgur.com/NXn6Nr6.png)
 
   ▪ Dos máquinas distintas por wifi. 
   ▪ Dos interfaces virtuales dentro de una misma máquina (ver anexo 1). 
@@ -77,12 +77,10 @@ La conexion del router es mediante enlace GPON delimitado a 600mb.
 Peculiaridades Movil Pablo:
 Conectado a red movil Vodafone España mediante enlace 4G+ Cat 6, bandas 800Mhz y 1800Mhz.
 Test TCP:
-![test TCP](https://imgur.com/jstkdYu)
+![test TCP](https://i.imgur.com/jstkdYu.png)
 
 Test UDP limite de ancho en infinito:
-![test UDP](https://imgur.com/2Y8WfKF)[test udp]
-
-
+![test UDP](https://i.imgur.com/2Y8WfKF.png)
 
 • Identificar el cuello de botella de la conexión. 
 • Documentar las conclusiones sobre los resultados obtenidos.
