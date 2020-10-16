@@ -77,10 +77,10 @@ La conexion del router es mediante enlace GPON delimitado a 600mb.
 Peculiaridades Movil Pablo:
 Conectado a red movil Vodafone España mediante enlace 4G+ Cat 6, bandas 800Mhz y 1800Mhz.
 Test TCP:
-![test TCP](https://i.imgur.com/jstkdYu.png)
+![test TCP](https://i.imgur.com/kLE6UBI.png)
 
 Test UDP limite de ancho en infinito:
-![test UDP](https://i.imgur.com/2Y8WfKF.png)
+![test UDP](https://i.imgur.com/yK2Rvdp.png)
 
 • Identificar el cuello de botella de la conexión. 
 • Documentar las conclusiones sobre los resultados obtenidos.
