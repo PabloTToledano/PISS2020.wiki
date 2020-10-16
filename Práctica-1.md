@@ -57,7 +57,14 @@ Iperf se utiliza para hacer distintas pruebas en redes, se crean flujos TCP y UD
 • Realizar diversas mediciones (variando el protocolo de transporte, el tamaño de ventana y el número de conexiones en paralelo) sobre el ancho de banda disponible entre:
 So
 
-  ▪ Dos máquinas distintas por cable. 
+  ▪ Dos máquinas distintas por cable.
+Prueba realizada sobre dos pc conectados mediante cable ethernet cat  5e a switch Fast Ethernet 10/100.
+TCP  configuración por defecto:
+![test TCP](https://imgur.com/vXVEKIC) 
+
+TCP con window establecida a 69
+![test window 69](https://imgur.com/NXn6Nr6)
+
   ▪ Dos máquinas distintas por wifi. 
   ▪ Dos interfaces virtuales dentro de una misma máquina (ver anexo 1). 
   ▪ Loopback local. 
@@ -70,10 +77,10 @@ La conexion del router es mediante enlace GPON delimitado a 600mb.
 Peculiaridades Movil Pablo:
 Conectado a red movil Vodafone España mediante enlace 4G+ Cat 6, bandas 800Mhz y 1800Mhz.
 Test TCP:
-image::https://imgur.com/a/jstkdYu[test tcp]
+![test TCP](https://imgur.com/jstkdYu)
 
 Test UDP limite de ancho en infinito:
-image::https://imgur.com/a/2Y8WfKF[test udp]
+![test UDP](https://imgur.com/2Y8WfKF)[test udp]
 
 
 
