@@ -65,6 +65,7 @@ TCP  configuración por defecto:
 
 TCP con window establecida a 69
 ![test window 69](https://i.imgur.com/NXn6Nr6.png)
+
 El cuello de botella en el primer caso se encuentra en el switch Fast Ethernet que solo dispone de un ancho de banda de hasta 100Mb/s. En el segundo caso el cuello de botella se encuentra en el diminuto tamaño de la ventana, al ser tan pequeño se descartan la mayoria de paquetes lo que fuerza al protocolo TCP a realizar reenvios provocando un thoughtput bastante inferior al esperado.
 
   ▪ Dos máquinas distintas por wifi.
