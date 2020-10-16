@@ -119,5 +119,29 @@ Test UDP limite de ancho en infinito:
 El cuello de botella en ambas pruebas se encuentra en el enlace 4G. El ancho de banda de la conexion 4G puede llegar a 300mb teóricos, pero debido a la naturaleza de esta conexión, se ve delimitada por aspectos como el número de usuarios conectados a la BTS o el medio (si existen paredes, distancia a la antena,etc)
 
 • Identificar el cuello de botella de la conexión. 
+
+El cuello de botella está definido en cada uno de los casos de estudio.
+
 • Documentar las conclusiones sobre los resultados obtenidos.
+
+La velocidad de tranferencia de datos en las comunicaciones depende mayoritariamente del medio escogido para la transmisión de estas.
+En algunos casos como ha sido documentado en los cuellos de botella, puede intervenir el tamaño de ventana debido al descarte de paquetes.
+
+•Documentación
+
+Apartado 1A: 
+
+Dennis Derickson, Marcus Müller: Digital communications test and measurement. High-speed physical layer characterization. Prentice Hall, Upper Saddle River NJ 2007, ISBN 978-0-13-220910-6
+
+Wolfgang Maichen: Digital Timing Measurements. From Scopes and Probes to Timing and Jitter. (= Frontiers in Electronic Testing; 33). Springer US, Berlín 2006, ISBN 0-387-31418-0
+
+"What is Latency?" : http://www.webopedia.com/TERM/L/latency.html
+
+TANENBAUM, ANDREW S. (2003). «LA SUBCAPA DE CONTROL DE ACCESO AL MEDIO»
+
+Apartado 1B:
+
+iperf3 man page
+https://www.mankier.com/1/iperf3
+
 
