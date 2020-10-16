@@ -56,7 +56,7 @@ Iperf se utiliza para hacer distintas pruebas en redes, se crean flujos TCP y UD
 -B permite establer la interfaz a usar
 
 • Realizar diversas mediciones (variando el protocolo de transporte, el tamaño de ventana y el número de conexiones en paralelo) sobre el ancho de banda disponible entre:
-So
+
 
   ▪ Dos máquinas distintas por cable.
 Prueba realizada sobre dos pc conectados mediante cable ethernet cat  5e a switch Fast Ethernet 10/100.
